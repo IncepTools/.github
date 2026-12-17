@@ -1,0 +1,50 @@
+name: Bug report
+description: Something behaves differently from how it is documented or intended.
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. A minimal reproduction gets a fix far faster than a
+        description does. If this is a security issue, stop and read our
+        [security policy](https://github.com/IncepTools/.github/blob/main/SECURITY.md) instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Include the real error and stack trace, as text rather than a screenshot.
+      render: text
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations: { required: true }
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The smallest code or command sequence that shows the problem.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Project version
+      description: Release, tag or commit SHA.
+    validations: { required: true }
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime and OS
+      placeholder: "go 1.26.1 / Python 3.13 / Node 22 — macOS 15, Linux, Windows"
+    validations: { required: true }
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else
+      description: Workarounds you found, related issues, what you have already ruled out.
+    validations: { required: false }

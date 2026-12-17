@@ -1,0 +1,4 @@
+# Org-wide funding defaults for IncepTools.
+# IncepTools is sponsored by DataDack; development is funded directly rather
+# than through donation platforms.
+custom: ["https://www.datadack.com"]

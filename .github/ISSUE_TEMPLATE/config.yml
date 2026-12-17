@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    url: https://github.com/orgs/IncepTools/discussions
+    about: Ask how to do something, or float a change before building it.
+  - name: Report a security vulnerability
+    url: https://github.com/IncepTools/.github/blob/main/SECURITY.md
+    about: Please do not open a public issue for security problems.
+  - name: Documentation
+    url: https://www.inceptools.dev/
+    about: Guides and reference for the IncepTools projects.

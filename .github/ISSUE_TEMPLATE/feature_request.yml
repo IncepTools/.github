@@ -1,0 +1,37 @@
+name: Feature request
+description: Propose a change once you have discussed the shape of it.
+labels: ["enhancement", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For anything substantial, please start in
+        [Discussions](https://github.com/orgs/IncepTools/discussions) — it is a shorter
+        path to agreement than a pull request is. These projects are opinionated: a second
+        way to do something we already support needs an argument for why the first is not
+        enough.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do that is hard or impossible today? Describe the problem, not the solution.
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+      description: Sketch the API or behaviour. Example code is welcome.
+    validations: { required: true }
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you tried or considered
+      description: Workarounds that exist today, and why they fall short.
+    validations: { required: false }
+  - type: checkboxes
+    id: willing
+    attributes:
+      label: Contribution
+      options:
+        - label: I am willing to open a pull request for this
+          required: false
