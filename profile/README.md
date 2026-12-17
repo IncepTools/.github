@@ -5,7 +5,7 @@
 
 **Opinionated frameworks, sharp tools, and the unglamorous infrastructure underneath.**
 
-Open source, built in the open, sponsored by [DataDack](https://www.datadack.com).
+Open source, built in the open, sponsored by **[DataDack](https://www.datadack.com)** · [github.com/DataDack](https://github.com/DataDack)
 
 [Website](https://www.inceptools.dev/) · [Blog](https://www.inceptools.dev/blog) · [Discussions](https://github.com/IncepTools/.github/discussions) · [Brand](https://github.com/IncepTools/brand)
 
@@ -71,9 +71,15 @@ affected repository — see our [security policy](https://github.com/IncepTools/
 ---
 
 <div align="center">
+
+<a href="https://github.com/DataDack">
+<img src="https://raw.githubusercontent.com/IncepTools/brand/main/sponsor/sponsored-by-datadack-900.png#gh-light-mode-only" alt="Sponsored by DataDack" height="56">
+<img src="https://raw.githubusercontent.com/IncepTools/brand/main/sponsor/sponsored-by-datadack-dark-900.png#gh-dark-mode-only" alt="Sponsored by DataDack" height="56">
+</a>
+
 <sub>
 
-Sponsored by **[DataDack](https://www.datadack.com)** · Apache-2.0 and MIT unless a repository says otherwise
+[datadack.com](https://www.datadack.com) · [github.com/DataDack](https://github.com/DataDack) · Apache-2.0 and MIT unless a repository says otherwise
 
 </sub>
 </div>

@@ -1,4 +1,8 @@
-# Org-wide funding defaults for IncepTools.
-# IncepTools is sponsored by DataDack; development is funded directly rather
-# than through donation platforms.
-custom: ["https://www.datadack.com"]
+# Organization-wide funding defaults for IncepTools.
+#
+# IncepTools is sponsored by DataDack, which funds development directly rather
+# than through a donation platform. The custom links drive the "Sponsor this
+# project" button on every repository that does not define its own FUNDING.yml.
+custom:
+  - "https://www.datadack.com"
+  - "https://github.com/DataDack"
