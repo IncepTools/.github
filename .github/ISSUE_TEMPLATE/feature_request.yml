@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         For anything substantial, please start in
-        [Discussions](https://github.com/orgs/IncepTools/discussions) — it is a shorter
+        [Discussions](https://github.com/IncepTools/.github/discussions) — it is a shorter
         path to agreement than a pull request is. These projects are opinionated: a second
         way to do something we already support needs an argument for why the first is not
         enough.

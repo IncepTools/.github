@@ -7,7 +7,7 @@
 
 Open source, built in the open, sponsored by [DataDack](https://www.datadack.com).
 
-[Website](https://www.inceptools.dev/) · [Blog](https://www.inceptools.dev/blog) · [Discussions](https://github.com/orgs/IncepTools/discussions) · [Brand](https://github.com/IncepTools/brand)
+[Website](https://www.inceptools.dev/) · [Blog](https://www.inceptools.dev/blog) · [Discussions](https://github.com/IncepTools/.github/discussions) · [Brand](https://github.com/IncepTools/brand)
 
 </div>
 
@@ -31,7 +31,7 @@ copy-paste, and that it should be opinionated enough to make the boring decision
 | | |
 |---|---|
 | **[packages](https://github.com/IncepTools/packages)** · MIT | A TypeScript monorepo of backend building blocks, starting with `@inceptools/db` — one adapter across MongoDB, SQL (Sequelize) and Redis. |
-| **[inceptools-cli](https://github.com/IncepTools/inceptools-cli)** | The `icpt` command line tool. |
+| **[inceptools-cli](https://github.com/IncepTools/inceptools-cli)** · GPL-3.0 | `icpt` — a zero-dependency database migration CLI for Go. Versioned migrations, scaffolding and schema checks. |
 | **[homebrew-tap](https://github.com/IncepTools/homebrew-tap)** | `brew tap inceptools/tap` — install our CLIs on macOS and Linux. |
 | **[sso-ui-cdn](https://github.com/IncepTools/sso-ui-cdn)** | Versioned, CDN-ready build output for the IncepTools SSO OAuth UI. |
 | **[brand](https://github.com/IncepTools/brand)** · CC BY 4.0 | Logo, colour and usage guidelines. |
@@ -54,7 +54,7 @@ guesswork.
 - **Want to change something substantial?** Open a discussion or an issue before you write
   the code. It is a short conversation that saves a long rewrite.
 - **First time here?** Look for issues labelled `good first issue`. If there are none open,
-  say hello in [Discussions](https://github.com/orgs/IncepTools/discussions) and we will
+  say hello in [Discussions](https://github.com/IncepTools/.github/discussions) and we will
   find you something.
 
 Every repository carries its own `CONTRIBUTING.md` with the setup, test and style commands

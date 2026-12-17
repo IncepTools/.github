@@ -4,7 +4,7 @@
 
 | You want to | Go to |
 |---|---|
-| Ask how to do something | [Discussions](https://github.com/orgs/IncepTools/discussions) |
+| Ask how to do something | [Discussions](https://github.com/IncepTools/.github/discussions) |
 | Report a bug | The repository's **Issues** tab |
 | Request a feature | Discussions first, then an issue once the shape is agreed |
 | Report a vulnerability | [Security policy](SECURITY.md) — **not** a public issue |

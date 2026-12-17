@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Question or idea
-    url: https://github.com/orgs/IncepTools/discussions
+    url: https://github.com/IncepTools/.github/discussions
     about: Ask how to do something, or float a change before building it.
   - name: Report a security vulnerability
     url: https://github.com/IncepTools/.github/blob/main/SECURITY.md
